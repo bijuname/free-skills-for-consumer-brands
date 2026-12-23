@@ -1,0 +1,8 @@
+interface:
+  display_name: The DPDP Consent Readiness Check, by Biju Nambiar
+  short_description: Score your sign-up forms and consent records against India's DPDP Act and Rules
+  default_prompt: Use $dpdp-consent-readiness-check to review my sign-up forms and consent process, ask me what you need, then give me my readiness report.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  allow_implicit_invocation: true
